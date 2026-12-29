@@ -1,3 +1,0 @@
-Day 2: Fulminating Farmland
-
-Original puzzle: https://adventofcode.com/2026/day/2
